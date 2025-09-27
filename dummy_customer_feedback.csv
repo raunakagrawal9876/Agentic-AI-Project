@@ -1,0 +1,201 @@
+review_id,created_at,channel,rating,text,product
+R00000,02-09-2025,app,4,Great customer support,Facewash
+R00001,28-08-2025,website,4,Excellent sound quality,T-shirt
+R00002,07-08-2025,amazon,4,Great customer support,Facewash
+R00003,06-09-2025,website,5,Worth the price,Facewash
+R00004,18-08-2025,instagram,4,Amazing packaging and presentation,Headphones
+R00005,12-09-2025,website,5,Worth the price,Backpack
+R00006,13-08-2025,instagram,2,Color is different from picture,Backpack
+R00007,11-09-2025,amazon,4,Worth the price,Moisturizer
+R00008,31-08-2025,website,4,Great customer support,Sneakers
+R00009,05-08-2025,website,5,Great customer support,T-shirt
+R00010,13-09-2025,amazon,5,Excellent sound quality,Moisturizer
+R00011,11-08-2025,instagram,5,Super fast delivery!,Headphones
+R00012,11-08-2025,amazon,2,App keeps crashing,Facewash
+R00013,11-08-2025,instagram,4,Worth the price,Sneakers
+R00014,01-09-2025,instagram,3,Size runs smaller than expected,T-shirt
+R00015,04-09-2025,website,5,Great customer support,Moisturizer
+R00016,16-09-2025,app,4,Worth the price,Backpack
+R00017,01-08-2025,amazon,4,Amazing packaging and presentation,Facewash
+R00018,08-08-2025,instagram,5,Super fast delivery!,T-shirt
+R00019,03-08-2025,instagram,2,Delivery was late,Headphones
+R00020,19-09-2025,app,4,Excellent sound quality,Backpack
+R00021,28-07-2025,app,2,Color is different from picture,T-shirt
+R00022,26-08-2025,amazon,2,App keeps crashing,Backpack
+R00023,06-09-2025,instagram,3,Size runs smaller than expected,Sneakers
+R00024,06-08-2025,instagram,2,App keeps crashing,Backpack
+R00025,14-08-2025,instagram,5,Super fast delivery!,Headphones
+R00026,19-09-2025,instagram,4,Amazing packaging and presentation,Moisturizer
+R00027,07-09-2025,instagram,1,Color is different from picture,Backpack
+R00028,27-08-2025,instagram,5,Worth the price,Backpack
+R00029,14-08-2025,app,5,Worth the price,Moisturizer
+R00030,10-08-2025,amazon,3,Delivery was late,Moisturizer
+R00031,31-07-2025,amazon,1,Package arrived damaged,Sneakers
+R00032,14-09-2025,amazon,5,Great customer support,Backpack
+R00033,18-09-2025,app,5,Super fast delivery!,Backpack
+R00034,18-08-2025,instagram,3,Delivery was late,Facewash
+R00035,11-08-2025,website,1,Customer service is slow,Backpack
+R00036,15-09-2025,instagram,3,Package arrived damaged,Backpack
+R00037,24-09-2025,website,4,Amazing packaging and presentation,Headphones
+R00038,18-09-2025,website,4,Great customer support,Facewash
+R00039,08-09-2025,app,1,Color is different from picture,Headphones
+R00040,07-09-2025,amazon,4,Worth the price,T-shirt
+R00041,18-09-2025,amazon,4,Super fast delivery!,Moisturizer
+R00042,02-08-2025,instagram,4,Great customer support,Facewash
+R00043,26-09-2025,website,2,Size runs smaller than expected,Moisturizer
+R00044,18-09-2025,app,5,Love the quality and fit,Sneakers
+R00045,21-09-2025,instagram,3,Package arrived damaged,Backpack
+R00046,19-09-2025,website,4,Worth the price,Facewash
+R00047,31-08-2025,app,2,Package arrived damaged,T-shirt
+R00048,04-09-2025,website,2,Package arrived damaged,Sneakers
+R00049,22-08-2025,amazon,1,App keeps crashing,T-shirt
+R00050,19-08-2025,website,5,Super fast delivery!,Moisturizer
+R00051,09-08-2025,app,1,Package arrived damaged,Moisturizer
+R00052,06-08-2025,amazon,4,Worth the price,Backpack
+R00053,16-08-2025,app,2,Customer service is slow,Backpack
+R00054,03-08-2025,website,4,Great customer support,T-shirt
+R00055,08-08-2025,website,5,Worth the price,Sneakers
+R00056,04-08-2025,instagram,5,Amazing packaging and presentation,Sneakers
+R00057,30-07-2025,instagram,2,Color is different from picture,Headphones
+R00058,07-09-2025,app,4,Excellent sound quality,Sneakers
+R00059,31-07-2025,amazon,2,Package arrived damaged,Moisturizer
+R00060,02-08-2025,amazon,5,Super fast delivery!,Headphones
+R00061,11-09-2025,amazon,2,Size runs smaller than expected,T-shirt
+R00062,15-09-2025,website,3,Color is different from picture,Moisturizer
+R00063,08-09-2025,instagram,4,Excellent sound quality,Backpack
+R00064,01-09-2025,app,3,Color is different from picture,Headphones
+R00065,06-08-2025,instagram,5,Love the quality and fit,Facewash
+R00066,07-08-2025,instagram,5,Excellent sound quality,Backpack
+R00067,09-09-2025,app,2,Package arrived damaged,T-shirt
+R00068,29-08-2025,instagram,1,Package arrived damaged,Headphones
+R00069,17-08-2025,website,4,Excellent sound quality,Facewash
+R00070,11-09-2025,instagram,5,Super fast delivery!,Facewash
+R00071,05-09-2025,app,5,Great customer support,Headphones
+R00072,21-09-2025,amazon,2,Package arrived damaged,Facewash
+R00073,31-08-2025,app,2,Customer service is slow,T-shirt
+R00074,26-08-2025,amazon,4,Amazing packaging and presentation,Facewash
+R00075,05-09-2025,website,5,Super fast delivery!,Moisturizer
+R00076,19-08-2025,instagram,5,Amazing packaging and presentation,T-shirt
+R00077,16-09-2025,website,5,Super fast delivery!,Moisturizer
+R00078,10-08-2025,amazon,2,Package arrived damaged,Headphones
+R00079,03-09-2025,amazon,1,Color is different from picture,Headphones
+R00080,18-08-2025,instagram,4,Super fast delivery!,Backpack
+R00081,19-08-2025,app,4,Love the quality and fit,T-shirt
+R00082,17-09-2025,website,4,Amazing packaging and presentation,Facewash
+R00083,13-08-2025,website,5,Super fast delivery!,Sneakers
+R00084,01-08-2025,amazon,4,Super fast delivery!,Sneakers
+R00085,01-08-2025,instagram,2,Customer service is slow,Headphones
+R00086,24-09-2025,instagram,1,App keeps crashing,Moisturizer
+R00087,24-09-2025,app,3,Delivery was late,Sneakers
+R00088,29-08-2025,app,5,Super fast delivery!,Sneakers
+R00089,15-08-2025,amazon,2,Customer service is slow,Sneakers
+R00090,19-09-2025,app,4,Great customer support,Headphones
+R00091,25-09-2025,amazon,3,App keeps crashing,Moisturizer
+R00092,10-09-2025,instagram,3,Package arrived damaged,Facewash
+R00093,15-09-2025,instagram,4,Excellent sound quality,Sneakers
+R00094,23-09-2025,instagram,5,Amazing packaging and presentation,Headphones
+R00095,04-09-2025,instagram,5,Excellent sound quality,Moisturizer
+R00096,16-09-2025,app,5,Excellent sound quality,Facewash
+R00097,01-08-2025,website,5,Super fast delivery!,T-shirt
+R00098,21-08-2025,instagram,5,Worth the price,Sneakers
+R00099,02-08-2025,instagram,4,Amazing packaging and presentation,Headphones
+R00100,17-09-2025,amazon,4,Great customer support,Headphones
+R00101,03-08-2025,website,5,Super fast delivery!,Headphones
+R00102,07-09-2025,instagram,4,Excellent sound quality,Sneakers
+R00103,13-09-2025,app,5,Amazing packaging and presentation,Headphones
+R00104,19-09-2025,website,3,Delivery was late,T-shirt
+R00105,17-08-2025,app,1,Delivery was late,Headphones
+R00106,08-08-2025,app,4,Worth the price,T-shirt
+R00107,01-08-2025,website,5,Love the quality and fit,Backpack
+R00108,28-07-2025,amazon,4,Worth the price,T-shirt
+R00109,05-08-2025,instagram,4,Love the quality and fit,Moisturizer
+R00110,30-08-2025,website,5,Excellent sound quality,T-shirt
+R00111,13-09-2025,amazon,2,Size runs smaller than expected,Facewash
+R00112,11-08-2025,amazon,4,Super fast delivery!,Headphones
+R00113,06-09-2025,app,4,Amazing packaging and presentation,Headphones
+R00114,29-07-2025,website,3,Delivery was late,Facewash
+R00115,18-08-2025,amazon,5,Love the quality and fit,Backpack
+R00116,01-08-2025,amazon,1,Color is different from picture,Facewash
+R00117,18-08-2025,app,5,Love the quality and fit,Moisturizer
+R00118,03-09-2025,instagram,4,Worth the price,T-shirt
+R00119,27-08-2025,app,4,Worth the price,Headphones
+R00120,24-09-2025,app,2,Size runs smaller than expected,Facewash
+R00121,06-09-2025,website,1,Color is different from picture,Sneakers
+R00122,14-08-2025,instagram,3,Delivery was late,T-shirt
+R00123,12-08-2025,website,4,Great customer support,Moisturizer
+R00124,14-09-2025,website,4,Great customer support,Backpack
+R00125,22-09-2025,amazon,2,Size runs smaller than expected,Moisturizer
+R00126,03-08-2025,app,2,Color is different from picture,Moisturizer
+R00127,12-09-2025,app,5,Amazing packaging and presentation,Headphones
+R00128,27-08-2025,app,5,Excellent sound quality,Facewash
+R00129,02-09-2025,amazon,4,Amazing packaging and presentation,T-shirt
+R00130,28-08-2025,website,3,Package arrived damaged,Moisturizer
+R00131,06-08-2025,website,1,Package arrived damaged,Facewash
+R00132,22-08-2025,website,4,Amazing packaging and presentation,Moisturizer
+R00133,28-08-2025,instagram,1,App keeps crashing,Headphones
+R00134,24-09-2025,website,5,Amazing packaging and presentation,Backpack
+R00135,31-08-2025,instagram,3,Color is different from picture,Moisturizer
+R00136,14-08-2025,website,2,Customer service is slow,T-shirt
+R00137,03-08-2025,instagram,2,Size runs smaller than expected,Sneakers
+R00138,03-09-2025,app,5,Amazing packaging and presentation,Headphones
+R00139,15-08-2025,amazon,4,Super fast delivery!,T-shirt
+R00140,02-08-2025,app,4,Worth the price,T-shirt
+R00141,06-08-2025,instagram,2,Package arrived damaged,Backpack
+R00142,02-08-2025,app,4,Super fast delivery!,Sneakers
+R00143,27-08-2025,website,3,Size runs smaller than expected,Backpack
+R00144,04-08-2025,instagram,5,Excellent sound quality,Facewash
+R00145,14-08-2025,amazon,3,Color is different from picture,Sneakers
+R00146,19-08-2025,instagram,5,Super fast delivery!,Backpack
+R00147,18-08-2025,app,5,Great customer support,Headphones
+R00148,25-09-2025,amazon,5,Love the quality and fit,T-shirt
+R00149,19-08-2025,amazon,3,Size runs smaller than expected,Moisturizer
+R00150,05-08-2025,website,3,Package arrived damaged,Backpack
+R00151,25-09-2025,instagram,5,Love the quality and fit,T-shirt
+R00152,26-09-2025,website,3,Size runs smaller than expected,Sneakers
+R00153,18-09-2025,amazon,3,Delivery was late,Headphones
+R00154,03-08-2025,website,3,Color is different from picture,Facewash
+R00155,17-08-2025,app,3,Delivery was late,Headphones
+R00156,02-08-2025,instagram,4,Love the quality and fit,Backpack
+R00157,20-08-2025,website,5,Great customer support,Backpack
+R00158,31-07-2025,website,1,Package arrived damaged,T-shirt
+R00159,08-09-2025,app,5,Great customer support,T-shirt
+R00160,31-08-2025,amazon,4,Great customer support,Sneakers
+R00161,12-08-2025,instagram,2,Delivery was late,Backpack
+R00162,07-09-2025,website,1,Color is different from picture,Moisturizer
+R00163,07-09-2025,app,5,Worth the price,Backpack
+R00164,31-08-2025,website,3,Delivery was late,Headphones
+R00165,20-09-2025,app,5,Amazing packaging and presentation,T-shirt
+R00166,23-08-2025,amazon,5,Great customer support,Facewash
+R00167,25-09-2025,instagram,3,Delivery was late,T-shirt
+R00168,19-09-2025,website,2,Size runs smaller than expected,Backpack
+R00169,05-09-2025,app,2,App keeps crashing,Backpack
+R00170,25-09-2025,amazon,1,Delivery was late,Moisturizer
+R00171,01-08-2025,instagram,4,Worth the price,Facewash
+R00172,31-08-2025,amazon,1,Customer service is slow,Headphones
+R00173,07-08-2025,website,4,Super fast delivery!,Facewash
+R00174,20-08-2025,amazon,1,App keeps crashing,Sneakers
+R00175,01-08-2025,website,3,Delivery was late,Moisturizer
+R00176,24-09-2025,app,2,Delivery was late,Facewash
+R00177,03-08-2025,instagram,5,Excellent sound quality,Backpack
+R00178,03-08-2025,amazon,5,Super fast delivery!,Sneakers
+R00179,12-08-2025,instagram,4,Excellent sound quality,Facewash
+R00180,19-08-2025,website,4,Amazing packaging and presentation,Backpack
+R00181,09-08-2025,app,4,Great customer support,Moisturizer
+R00182,22-08-2025,website,1,Color is different from picture,Headphones
+R00183,28-07-2025,app,5,Great customer support,Facewash
+R00184,21-09-2025,instagram,5,Excellent sound quality,Moisturizer
+R00185,01-08-2025,website,3,Customer service is slow,T-shirt
+R00186,27-08-2025,website,4,Excellent sound quality,Moisturizer
+R00187,02-08-2025,app,1,Size runs smaller than expected,T-shirt
+R00188,15-08-2025,app,1,Color is different from picture,Sneakers
+R00189,08-08-2025,website,1,Size runs smaller than expected,Headphones
+R00190,28-07-2025,amazon,5,Excellent sound quality,Headphones
+R00191,17-09-2025,website,5,Love the quality and fit,Facewash
+R00192,20-09-2025,instagram,4,Excellent sound quality,Moisturizer
+R00193,04-08-2025,app,5,Love the quality and fit,Headphones
+R00194,14-08-2025,app,1,Delivery was late,Facewash
+R00195,07-08-2025,website,4,Worth the price,Facewash
+R00196,02-08-2025,app,5,Great customer support,Backpack
+R00197,03-09-2025,amazon,4,Super fast delivery!,Sneakers
+R00198,14-09-2025,app,1,Delivery was late,Moisturizer
+R00199,06-08-2025,instagram,3,Package arrived damaged,Headphones
